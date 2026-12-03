@@ -32,3 +32,5 @@ photos/
 hostinger_upload_optimized*
 raw_photos_backup/
 *.zip
+
+package-lock.json
